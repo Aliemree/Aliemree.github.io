@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aliemree.github.io/sitemap.xml
