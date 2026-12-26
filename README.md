@@ -31,6 +31,10 @@ Ardından <http://localhost:8000> adresini aç.
 
 `master` dalına yapılan her push, GitHub Actions ile `site/` klasörünü GitHub Pages'e yayınlar.
 
+## Yazı tipleri
+
+Başlıklarda Bricolage Grotesque, metinde Geist kullanılır. İkisi de SIL Open Font License ile dağıtılır ve `site/fonts/` içinden sunulur.
+
 ## İletişim
 
 [LinkedIn](https://www.linkedin.com/in/ali-emre/) · [ali.emree.tr@gmail.com](mailto:ali.emree.tr@gmail.com)
